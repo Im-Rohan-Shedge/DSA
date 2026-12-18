@@ -63,6 +63,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/1004-max-consecutive-ones-iii) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Trie
 |  |
@@ -133,6 +134,7 @@
 | [0070-climbing-stairs](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0918-maximum-sum-circular-subarray) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Memoization
 |  |
 | ------- |
