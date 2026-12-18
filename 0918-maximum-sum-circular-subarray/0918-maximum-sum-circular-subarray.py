@@ -1,22 +1,18 @@
 class Solution:
     def maxSubarraySumCircular(self, nums: list[int]) -> int:
+        cmax = 0
+        cmin = 0
         total = sum(nums)
-
-        max_sum = float('-inf')
-        min_sum = float('inf')
-
-        curr_max = 0
-        curr_min = 0
-
+        maxsum = float("-inf")
+        minsum = float("inf")
         for n in nums:
-            curr_max = max(n, curr_max + n)
-            max_sum = max(max_sum, curr_max)
+            cmax = max(n, cmax + n)
+            maxsum = max(maxsum, cmax)
 
-            curr_min = min(n, curr_min + n)
-            min_sum = min(min_sum, curr_min)
+            cmin = min(n, cmin + n)
+            minsum = min(minsum, cmin)
 
-        # All elements are negative
-        if max_sum < 0:
-            return max_sum
+        if maxsum < 0:
+            return maxsum
 
-        return max(max_sum, total - min_sum)
+        return max(maxsum, total - minsum)
