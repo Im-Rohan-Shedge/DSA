@@ -34,6 +34,7 @@
 | [0067-add-binary](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0344-reverse-string) |
+| [0647-palindromic-substrings](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0680-valid-palindrome-ii) |
 ## Array
 |  |
@@ -109,6 +110,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0344-reverse-string) |
+| [0647-palindromic-substrings](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0680-valid-palindrome-ii) |
 ## Binary Search
 |  |
@@ -140,6 +142,7 @@
 | [0053-maximum-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0152-maximum-product-subarray) |
+| [0647-palindromic-substrings](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Im-Rohan-Shedge/DSACPP/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Memoization
